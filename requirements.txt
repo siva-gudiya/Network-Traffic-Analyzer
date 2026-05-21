@@ -1,0 +1,17 @@
+Flask==3.0.3
+scapy==2.5.0
+pandas==2.2.2
+numpy==1.26.4
+matplotlib==3.8.4
+seaborn==0.13.2
+
+🚨 Important Note
+scapy may require admin/root privileges to sniff packets
+
+On Windows, you might also need:
+
+pip install pywin32
+
+On Linux:
+
+sudo apt install tcpdump
